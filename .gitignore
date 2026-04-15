@@ -1,0 +1,16 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+
+# Data (raw data is regenerated; database is the artifact)
+data/raw/
+data/pipeline.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
